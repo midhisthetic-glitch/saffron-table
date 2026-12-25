@@ -1,0 +1,31 @@
+1. Brand identity
+Prompt: "Create a name and tone of voice for a family restaurant serving slow-cooked South Asian food."
+Content on website:
+Saffron Table. Warm, family friendly tone.
+ 
+2. Headings and body content
+Prompt: "Write the hero heading, subheading, section headings and About paragraph for Saffron Table."
+Content on website:
+Hero: Slow-cooked, shared warm
+Subheading: Charcoal grills, fragrant rice and fresh bread, made for the whole table.
+Sections: Our kitchen, Menu, Visit us, Send us a message
+About: Saffron Table is a family restaurant built on patient cooking. We grind our spices each morning, marinate overnight and bake bread to order.
+ 
+3. Menu descriptions
+Prompt: "List 2 starters, 2 mains and 2 desserts with prices in USD and short descriptions."
+Content on website:
+Seekh kebab $7: Minced beef skewers, green chilli, mint chutney.
+Lentil soup $5: Red lentils, cumin butter, lemon.
+Chicken biryani $12: Layered basmati, saffron, fried onion, raita.
+Paneer karahi $11: Tomato, ginger and black pepper, with naan.
+Kheer $4: Cardamom rice pudding with pistachio.
+Gulab jamun $4: Warm milk dumplings in rose syrup.
+ 
+4. Contact details
+Prompt: "Create fictional contact details for Saffron Table: address, hours, phone and email."
+Content on website:
+12 Garden Street, Old Town
+Open daily, 12 pm to 11 pm
++1 555 0100 200
+hello@saffrontable.example
+ 
